@@ -1,0 +1,40 @@
+*{
+    margin:0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height:100%;
+}
+
+.container{
+    /* text-align: center; */
+    /* max-width: 70vw; */
+}
+
+h2{
+    width: 50em;
+    background-color: red;
+}
+
+
+.parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:50%;
+    background-color: blue;
+}
+
+.child1{
+    height: 100px;
+    width:100px;
+    background-color: pink;
+
+}
+
+.child2{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+}
