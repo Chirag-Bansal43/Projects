@@ -1,0 +1,93 @@
+/* Reset basic styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background layout */
+body {
+    background-color: #5CB3E6; /* Light blue background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main Form Container */
+.card {
+    background-color: #2D3D5A; /* Dark blue card background */
+    width: 380px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.card h2 {
+    color: #FFFFFF;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Input Wrappers */
+.input-group {
+    margin-bottom: 15px;
+}
+
+/* Labels */
+.input-group label {
+    display: block;
+    color: #A3B8CC; /* Light grayish-blue text */
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* Input Fields */
+.input-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid transparent; /* Transparent border to avoid layout shift on focus */
+    border-radius: 4px;
+    font-size: 15px;
+    background-color: #F4F8FB;
+    color: #000000;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+/* Active/Focused Input State (Matches the 'Year' field in the image) */
+.input-group input.active-input, 
+.input-group input:focus {
+    border: 2px solid #5CB3E6; 
+}
+
+/* Call to Action Button */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #61C5DA; /* Cyan button */
+    color: #FFFFFF;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #4EB1C6;
+}
+
+/* Bottom empty decorative box */
+.empty-footer-box {
+    margin-top: 15px;
+    height: 30px;
+    background-color: #344666; /* Slightly lighter than the card background */
+    border-radius: 4px;
+}
